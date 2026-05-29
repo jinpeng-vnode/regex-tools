@@ -1,0 +1,7 @@
+services:
+  regex-tools:
+    build: .
+    container_name: regex-tools
+    ports:
+      - "8847:80"
+    restart: unless-stopped
