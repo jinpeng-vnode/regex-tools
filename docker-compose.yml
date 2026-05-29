@@ -3,5 +3,5 @@ services:
     build: .
     container_name: regex-tools
     ports:
-      - "8847:80"
+      - "8849:80"
     restart: unless-stopped
