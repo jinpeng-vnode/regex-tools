@@ -1,5 +1,4 @@
 <script setup lang="ts">
-import { useRegexStore } from '../stores/regex'
 import RegexInput from '../components/RegexInput.vue'
 import TestTextEditor from '../components/TestTextEditor.vue'
 import MatchResults from '../components/MatchResults.vue'
@@ -8,8 +7,6 @@ import TemplateLibrary from '../components/TemplateLibrary.vue'
 import EngineSelector from '../components/EngineSelector.vue'
 import AppHeader from '../components/AppHeader.vue'
 import AppFooter from '../components/AppFooter.vue'
-
-const store = useRegexStore()
 </script>
 
 <template>
